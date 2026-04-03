@@ -726,11 +726,11 @@ class Date
             case "h":
                 return $this->toString('g');
             case "KK": // 00 .. 11
-                return str_pad($this->toString('g') - 1, 2, '0');
+                return str_pad($this->toString('g') - 1, 2, '0', STR_PAD_LEFT);
             case "K": // 0 .. 11
                 return $this->toString('g') - 1;
             case "kk": // 01 .. 24
-                return str_pad($this->toString('G') + 1, 2, '0');
+                return str_pad($this->toString('G') + 1, 2, '0', STR_PAD_LEFT);
             case "k": // 1 .. 24
                 return $this->toString('G') + 1;
             // minute
